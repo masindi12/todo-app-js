@@ -2,9 +2,7 @@
 
 A simple To-Do List app that runs in your browser. No install needed.
 
-**Live Website:** https://yourusername.github.io/todo-app-js/
-*(Replace this with your real GitHub Pages link)*
-
+**Live Website:** https://masindi12.github.io/todo-app-js/ 
 ---
 
 ## What it does
